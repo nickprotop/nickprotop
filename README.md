@@ -8,16 +8,6 @@ Building developer tools and terminal applications with C# and .NET since the KD
 
 ---
 
-## TaskRhythm
-
-### [TaskRhythm](https://taskrhythmapp.com)
-
-An Android task app built around repeating tasks: it knows workdays and 21 countries' holidays, and you choose, per task, what happens when you miss one. Free on the phone and offline; Pro, paid once, adds sync, a web app, a calendar feed and sharing, on its own server. Kotlin and Jetpack Compose on the phone, C# / ASP.NET Core on the server.
-
-[Website](https://taskrhythmapp.com) · [Google Play](https://play.google.com/store/apps/details?id=com.taskrhythm)
-
----
-
 ## Terminal UI Framework
 
 ### [ConsoleEx (SharpConsoleUI)](https://github.com/nickprotop/ConsoleEx) &nbsp; ![Stars](https://img.shields.io/github/stars/nickprotop/ConsoleEx?style=flat&color=blue)
@@ -121,4 +111,4 @@ Console-based .NET IDE with LSP IntelliSense, integrated git, multiple terminal 
 
 ---
 
-<sub>Built with C# / .NET, running natively on Linux and Windows, and Kotlin for Android.</sub>
+<sub>All projects are built with C# / .NET and run natively on Linux and Windows.</sub>
